@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpendWise | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">SpendWise</a>
+    <nav>
+      <a class="active" href="dashboard.html">Dashboard</a>
+      <a href="add-expense.html">Add Expense</a>
+      <a href="expenses.html">Expenses</a>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="page-heading">
+      <h2>Dashboard</h2>
+      <p id="welcomeText" class="muted">Welcome!</p>
+    </section>
+    <section class="summary-grid">
+      <article class="summary-card"><p>Total Expenses</p><h3 id="totalAmount">₹0</h3></article>
+      <article class="summary-card"><p>Transactions</p><h3 id="transactionCount">0</h3></article>
+      <article class="summary-card"><p>Highest Expense</p><h3 id="highestExpense">₹0</h3></article>
+      <article class="summary-card"><p>Average Expense</p><h3 id="averageExpense">₹0</h3></article>
+    </section>
+    <section class="panel recent-panel">
+      <div class="panel-heading"><h3>Recent Expenses</h3><a href="expenses.html">View all</a></div>
+      <div id="recentExpenses" class="recent-list"></div>
+      <p id="recentEmpty" class="empty-state">No expenses added yet.</p>
+    </section>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

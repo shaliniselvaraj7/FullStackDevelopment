@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpendWise | All Expenses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">SpendWise</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="add-expense.html">Add Expense</a>
+      <a class="active" href="expenses.html">Expenses</a>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="page-heading"><h2>All Expenses</h2></section>
+    <section class="panel expenses-panel">
+      <div class="filter-row">
+        <input type="search" id="search" placeholder="Search title..." aria-label="Search expenses">
+        <select id="filter" aria-label="Filter by category">
+          <option value="all">All categories</option>
+          <option>Food</option><option>Bills</option><option>Shopping</option>
+          <option>Travel</option><option>Health</option><option>Education</option><option>Other</option>
+        </select>
+        <select id="sort" aria-label="Sort expenses">
+          <option value="default">Default order</option>
+          <option value="newest">Date: Newest first</option>
+          <option value="oldest">Date: Oldest first</option>
+          <option value="high">Amount: High to low</option>
+          <option value="low">Amount: Low to high</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Title</th><th>Amount</th><th>Category</th><th>Date</th><th>Action</th></tr></thead>
+          <tbody id="expenseList"></tbody>
+        </table>
+      </div>
+      <p id="empty" class="empty-state">No expenses found.</p>
+    </section>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/expenses.js"></script>
+</body>
+</html>
